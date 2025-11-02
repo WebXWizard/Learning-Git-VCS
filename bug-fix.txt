@@ -3,7 +3,7 @@
 
 A simple bug tracking and reporting system that helps developers log, manage, and resolve software bugs efficiently.
 
----
+----------------------------------
 
 # 🚀 Features
 - Add, edit, and delete bug reports  
