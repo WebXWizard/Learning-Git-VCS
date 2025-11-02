@@ -1,4 +1,4 @@
-# 🐞 Bug File
+# 🐞 Bug File - By WebXWizard 
 
 A simple bug tracking and reporting system that helps developers log, manage, and resolve software bugs efficiently.
 
