@@ -1,5 +1,5 @@
 # 🐞 Bug File - How to Fix Bugs and Bug-File ✅
- - By WebXWizard
+ - By WebXWizard (BCA) - 2025 
 
 A simple bug tracking and reporting system that helps developers log, manage, and resolve software bugs efficiently.
 
